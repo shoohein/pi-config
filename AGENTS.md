@@ -1,0 +1,36 @@
+# Global Agent Rules
+
+## Git Commit Rules
+
+### Scope & Safety
+- Handle only local Git changes (staged and unstaged) by default.
+- Do NOT `push`, create PRs, `amend`, `force-push`, `rebase`, change Git config, or use `--no-verify` unless explicitly requested by the user in the current session.
+- If any of the above operations are explicitly requested, confirm with the user before executing.
+- Never commit files containing potential secrets or credentials.
+
+### Commit Granularity (Atomic Commits)
+- Group changes into small, logical atomic commits (one logical change per commit; ideally one file per commit when practical).
+- Separate commits for code, tests, documentation, configuration, and CI changes.
+- If a single file contains multiple unrelated changes, split them (e.g., via `git add -p`).
+- Only combine changes when they are inseparably linked (e.g., a rename with reference updates).
+
+### Commit Message Format
+Use semantic prefixes:
+
+```text
+<prefix>: <short summary>
+<prefix>(<scope>): <short summary>
+```
+
+Allowed prefixes:
+- `feat`: New functionality
+- `fix`: Bug fix
+- `docs`: Documentation only
+- `refactor`: Code restructuring (no behavior change)
+- `test`: Tests only
+- `chore`: Tooling, build, or config (no user-facing change)
+- `ci`: CI configuration or workflow changes
+
+Scope & Summary rules:
+- Use `<scope>` (a short single-word module/component identifier) when the change is module-specific, matching the granularity of existing `git log` history. Omit `<scope>` for cross-cutting or broad changes.
+- Write specific summaries containing concrete keywords discoverable via `git log --grep` rather than generic phrases.
