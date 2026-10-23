@@ -8,5 +8,8 @@ sessions/
 /npm/
 /bin/
 
+# Environment-specific model configuration
+/models.json
+
 # Auto-generated / externally managed integration files
 extensions/herdr-agent-state.ts
