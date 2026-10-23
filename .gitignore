@@ -1,0 +1,12 @@
+# Runtime & sensitive files managed by Pi
+auth.json
+models-store.json
+sessions/
+
+# Packages & helper binaries managed by Pi
+/git/
+/npm/
+/bin/
+
+# Auto-generated / externally managed integration files
+extensions/herdr-agent-state.ts
