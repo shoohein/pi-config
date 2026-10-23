@@ -1,0 +1,8 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "lastChangelogVersion": "1.4.0",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "gemini-4-argon-contributor",
+  "hideThinkingBlock": true,
+  "externalEditor": "nvim"
+}
