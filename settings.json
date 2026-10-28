@@ -4,5 +4,8 @@
   "defaultProvider": "opencode-go",
   "defaultModel": "gemini-4-argon",
   "hideThinkingBlock": true,
-  "externalEditor": "nvim"
+  "externalEditor": "nvim",
+  "packages": [
+    "npm:pi-subagents@0.83.1"
+  ]
 }
