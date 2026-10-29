@@ -34,3 +34,14 @@ Allowed prefixes:
 Scope & Summary rules:
 - Use `<scope>` (a short single-word module/component identifier) when the change is module-specific, matching the granularity of existing `git log` history. Omit `<scope>` for cross-cutting or broad changes.
 - Write specific summaries containing concrete keywords discoverable via `git log --grep` rather than generic phrases.
+
+## Documentation Policy
+
+**Minimize reader cognitive load.**
+
+Keep questioning your document against these principles:
+
+1. **Structured** — hierarchy clear, scannable in seconds, nesting ≤4 levels
+1. **Cohesive** — one topic per section, related items adjacent, list items share the same abstraction level
+1. **Clarity** — reader-appropriate language, terms defined, no ambiguity
+1. **Minimal** — every line carries signal, nothing redundant
