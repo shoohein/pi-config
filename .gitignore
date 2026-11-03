@@ -2,6 +2,9 @@
 auth.json
 models-store.json
 sessions/
+/intercom/
+/missions/
+/pi-subagents/
 
 # Packages & helper binaries managed by Pi
 /git/
