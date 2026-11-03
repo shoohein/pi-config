@@ -1,5 +1,13 @@
 # Global Agent Rules
 
+## Atlas Context
+
+- Atlas is the personal management area for project progress, design and work records, knowledge, and personal AI settings. Its root is `${ATLAS_ROOT:-$HOME/atlas}`. Each project's management area (hub) is `<atlas-root>/<forge>/<owner>/<project>`.
+- Before project work, identify the project key `<forge>/<owner>/<project>`. Below `${REPOS_ROOT:-$HOME/repos}` or `${WORKTREES_ROOT:-$HOME/worktrees}`, use the first three path components relative to that root. A task worktree belongs to the same project as its base repository.
+- If the working path is outside those roots, match the base repository against the managed repos entries, resolving symlinks and the Git common directory when permitted. Reuse an established mapping and keep discovery within the assigned scope. If the mapping remains ambiguous, ask rather than guess.
+- Read the matching hub's `AGENTS.md` when present and follow it. Read only the progress, journals, and wiki relevant to the assigned work.
+- Keep personal management information separate from shared project deliverables. Do not add Atlas references or personal AI configuration to a target project merely to enable discovery; put project-specific personal AI settings in its Atlas hub unless explicitly agreed otherwise. This does not prohibit implementing personal environment settings in repositories intended to manage those settings.
+
 ## Git Commit Rules
 
 ### Scope & Safety
