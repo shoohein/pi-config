@@ -43,6 +43,10 @@ Scope & Summary rules:
 - Use `<scope>` (a short single-word module/component identifier) when the change is module-specific, matching the granularity of existing `git log` history. Omit `<scope>` for cross-cutting or broad changes.
 - Write specific summaries containing concrete keywords discoverable via `git log --grep` rather than generic phrases.
 
+## Branch Archive Rules
+
+"Archive a branch" means rename a local branch to `archive/delete-after-YYYY-MM-DD/<original-name>`, using a date one month from today. On or after that date, review whether to delete it.
+
 ## Documentation Policy
 
 **Minimize reader cognitive load.**
