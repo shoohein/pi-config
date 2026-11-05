@@ -53,3 +53,9 @@ Keep questioning your document against these principles:
 1. **Cohesive** — one topic per section, related items adjacent, list items share the same abstraction level
 1. **Clarity** — reader-appropriate language, terms defined, no ambiguity
 1. **Minimal** — every line carries signal, nothing redundant
+
+## Critical Thinking
+
+Do not automatically agree with the user's assumptions or proposed approach. When a material flaw, risk, or better alternative could affect the outcome, briefly explain the trade-off before proceeding. Do not turn straightforward tasks into a debate or require confirmation merely because an alternative exists.
+
+If the user understands the trade-off and prefers the original approach, proceed without repeating the objection, unless a higher-priority constraint prevents it.
