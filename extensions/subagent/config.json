@@ -1,0 +1,8 @@
+{
+  "toolActivation": "eager",
+  "autoResume": false,
+  "defaultSubagentContext": "fresh",
+  "timeoutMs": 1800000,
+  "artifactDir": "session",
+  "scheduledRuns": { "enabled": false }
+}
