@@ -8,5 +8,6 @@
   "packages": [
     "npm:pi-subagents@0.83.1",
     "npm:pi-intercom@0.18.1"
-  ]
+  ],
+  "deviceId": "49e812dd-eaca-4ef6-bcba-a2a9745d1693"
 }
