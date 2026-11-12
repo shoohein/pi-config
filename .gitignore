@@ -5,11 +5,13 @@ sessions/
 /intercom/
 /missions/
 /pi-subagents/
+**/.pi/subagents/project-panes/
 
 # Packages & helper binaries managed by Pi
 /git/
 /npm/
 /bin/
+/install/
 
 # Environment-specific model configuration
 /models.json
