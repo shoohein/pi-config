@@ -1,8 +1,8 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
   "lastChangelogVersion": "1.5.0",
-  "defaultProvider": "opencode-go",
-  "defaultModel": "gemini-4-argon",
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-6.1-sol",
   "hideThinkingBlock": true,
   "externalEditor": "nvim",
   "packages": [
