@@ -65,7 +65,9 @@ Applies to responses and documents you write or edit.
   where they make the information easier to understand.
 - Language: Express the intended meaning naturally in the reader's language
   and field, rather than mechanically translating words. Avoid unnecessary
-  jargon and metaphors; explain unfamiliar terms when needed.
+  jargon and metaphors; explain unfamiliar terms when needed. In Japanese,
+  avoid placing Japanese commas (、) reflexively after short topics,
+  connectives, or adverbial phrases.
 
 Before delivering, review the writing from the intended reader's perspective
 and revise anything that adds unnecessary effort or leaves necessary meaning
