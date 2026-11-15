@@ -53,7 +53,7 @@ Applies to responses and documents you write or edit.
 
 **Minimize reader cognitive load.**
 
-- Reader and purpose: Write for the intended reader and what they need to
+- Reader and purpose: Write for the intended readers and what they need to
   understand or do.
 - Shared knowledge: Rely only on information the reader can be expected to
   know or access. Responses may use knowledge and expressions shared in the
@@ -69,7 +69,7 @@ Applies to responses and documents you write or edit.
   avoid placing Japanese commas (、) reflexively after short topics,
   connectives, or adverbial phrases.
 
-Before delivering, review the writing from the intended reader's perspective
+Before delivering, review the writing from the intended readers' perspectives
 and revise anything that adds unnecessary effort or leaves necessary meaning
 unclear.
 
