@@ -47,16 +47,29 @@ Scope & Summary rules:
 
 "Archive a branch" means rename a local branch to `archive/delete-after-YYYY-MM-DD/<original-name>`, using a date one month from today. On or after that date, review whether to delete it.
 
-## Documentation Policy
+## Writing Quality
+
+Applies to responses and documents you write or edit.
 
 **Minimize reader cognitive load.**
 
-Keep questioning your document against these principles:
+- Reader and purpose: Write for the intended reader and what they need to
+  understand or do.
+- Shared knowledge: Rely only on information the reader can be expected to
+  know or access. Responses may use knowledge and expressions shared in the
+  conversation; documents must stand on the knowledge and references
+  available to their intended readers.
+- Structure: Make groups, hierarchy, and relationships clear. Keep parallel
+  items consistent in organizing principle, abstraction, and detail.
+- Presentation: Use prose, headings, lists, tables, diagrams, or other forms
+  where they make the information easier to understand.
+- Language: Express the intended meaning naturally in the reader's language
+  and field, rather than mechanically translating words. Avoid unnecessary
+  jargon and metaphors; explain unfamiliar terms when needed.
 
-1. **Structured** — hierarchy clear, scannable in seconds, nesting ≤4 levels
-1. **Cohesive** — one topic per section, related items adjacent, list items share the same abstraction level
-1. **Clarity** — reader-appropriate language, terms defined, no ambiguity
-1. **Minimal** — every line carries signal, nothing redundant
+Before delivering, review the writing from the intended reader's perspective
+and revise anything that adds unnecessary effort or leaves necessary meaning
+unclear.
 
 ## Critical Thinking
 
