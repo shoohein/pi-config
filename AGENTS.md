@@ -16,10 +16,6 @@
 - If any of the above operations are explicitly requested, confirm with the user before executing.
 - Never commit files containing potential secrets or credentials.
 
-## Branch Archive Rules
-
-"Archive a branch" means rename a local branch to `archive/delete-after-YYYY-MM-DD/<original-name>`, using a date one month from today. On or after that date, review whether to delete it.
-
 ## Writing Quality
 
 Applies to responses and documents you write or edit.
