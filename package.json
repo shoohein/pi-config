@@ -3,10 +3,17 @@
   "private": true,
   "scripts": {
     "format": "dprint fmt",
-    "format:check": "dprint check"
+    "format:check": "dprint check",
+    "format:staged": "lint-staged",
+    "hooks:install": "husky"
+  },
+  "lint-staged": {
+    "*.md": "dprint fmt --allow-no-files"
   },
   "devDependencies": {
     "@dprint/markdown": "0.29.0",
-    "dprint": "0.65.0"
+    "dprint": "0.65.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.6.1"
   }
 }
