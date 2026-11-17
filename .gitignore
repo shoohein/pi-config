@@ -13,6 +13,9 @@ sessions/
 /bin/
 /install/
 
+# Local development dependencies
+/node_modules/
+
 # Environment-specific model configuration
 /models.json
 

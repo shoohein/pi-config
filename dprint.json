@@ -1,0 +1,18 @@
+{
+  "lineWidth": 62,
+  "newLineKind": "lf",
+  "includes": ["AGENTS.md", "agents/**/*.md", "prompts/**/*.md", "skills/**/*.md"],
+  "excludes": ["node_modules", ".git"],
+  "markdown": {
+    "textWrap": "always",
+    "wrapUnspacedScripts": true,
+    "wrapCodeSpans": false,
+    "hardBreakKind": "doubleSpace",
+    "codeBlock.skipFormat": true,
+    "codeBlock.preserveBlankLines": true,
+    "codeBlock.preserveIndentation": true,
+    "html.skipFormat": true,
+    "table.skipFormat": false
+  },
+  "plugins": ["./node_modules/@dprint/markdown/plugin.wasm"]
+}
