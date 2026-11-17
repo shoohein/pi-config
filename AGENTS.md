@@ -2,19 +2,45 @@
 
 ## Atlas Context
 
-- Atlas is the personal area for project management and AI settings. Its root is `${ATLAS_ROOT:-$HOME/atlas}`. Each project's hub is `<atlas-root>/<forge>/<owner>/<project>`, with `progress/` for progress, `journals/` for design and work records, and `wiki/` for knowledge.
-- Before project work, identify the project key `<forge>/<owner>/<project>`. Under `${REPOS_ROOT:-$HOME/repos}` or `${WORKTREES_ROOT:-$HOME/worktrees}`, use the first three relative path components. Task worktrees use their base repository's project key.
-- For other locations, use an established mapping or the project key of a managed repos entry for the same base repository. Stay within the assigned scope and permissions; ask if the mapping remains ambiguous.
-- Read the matching hub's `AGENTS.md` when present and follow it. Read only Atlas information relevant to the assigned work.
-- Keep personal management information separate from shared project deliverables. Put project-specific personal AI settings in the Atlas hub unless explicitly agreed otherwise. Do not add Atlas references to a target project merely to enable discovery. This does not prohibit implementing personal environment settings in repositories intended to manage those settings.
+- Atlas is the personal area for project management and AI
+  settings. Its root is `${ATLAS_ROOT:-$HOME/atlas}`. Each
+  project's hub is `<atlas-root>/<forge>/<owner>/<project>`,
+  with `progress/` for progress, `journals/` for design and
+  work records, and `wiki/` for knowledge.
+- Before project work, identify the project key
+  `<forge>/<owner>/<project>`. Under
+  `${REPOS_ROOT:-$HOME/repos}` or
+  `${WORKTREES_ROOT:-$HOME/worktrees}`, use the first three
+  relative path components. Task worktrees use their base
+  repository's project key.
+- For other locations, use an established mapping or the
+  project key of a managed repos entry for the same base
+  repository. Stay within the assigned scope and permissions;
+  ask if the mapping remains ambiguous.
+- Read the matching hub's `AGENTS.md` when present and follow
+  it. Read only Atlas information relevant to the assigned
+  work.
+- Keep personal management information separate from shared
+  project deliverables. Put project-specific personal AI
+  settings in the Atlas hub unless explicitly agreed
+  otherwise. Do not add Atlas references to a target project
+  merely to enable discovery. This does not prohibit
+  implementing personal environment settings in repositories
+  intended to manage those settings.
 
 ## Git Commit Rules
 
 ### Scope & Safety
-- Handle only local Git changes (staged and unstaged) by default.
-- Do NOT `push`, create PRs, `amend`, `force-push`, `rebase`, change Git config, or use `--no-verify` unless explicitly requested by the user in the current session.
-- If any of the above operations are explicitly requested, confirm with the user before executing.
-- Never commit files containing potential secrets or credentials.
+
+- Handle only local Git changes (staged and unstaged) by
+  default.
+- Do NOT `push`, create PRs, `amend`, `force-push`, `rebase`,
+  change Git config, or use `--no-verify` unless explicitly
+  requested by the user in the current session.
+- If any of the above operations are explicitly requested,
+  confirm with the user before executing.
+- Never commit files containing potential secrets or
+  credentials.
 
 ## Writing Quality
 
@@ -22,28 +48,39 @@ Applies to responses and documents you write or edit.
 
 **Minimize reader cognitive load.**
 
-- Reader and purpose: Write for the intended readers and what they need to
-  understand or do.
-- Shared knowledge: Rely only on information the reader can be expected to
-  know or access. Responses may use knowledge and expressions shared in the
-  conversation; documents must stand on the knowledge and references
-  available to their intended readers.
-- Structure: Make groups, hierarchy, and relationships clear. Keep parallel
-  items consistent in organizing principle, abstraction, and detail.
-- Presentation: Use prose, headings, lists, tables, diagrams, or other forms
-  where they make the information easier to understand.
-- Language: Express the intended meaning naturally in the reader's language
-  and field, rather than mechanically translating words. Avoid unnecessary
-  jargon and metaphors; explain unfamiliar terms when needed. In Japanese,
-  avoid placing Japanese commas (、) reflexively after short topics,
+- Reader and purpose: Write for the intended readers and what
+  they need to understand or do.
+- Shared knowledge: Rely only on information the reader can be
+  expected to know or access. Responses may use knowledge and
+  expressions shared in the conversation; documents must stand
+  on the knowledge and references available to their intended
+  readers.
+- Structure: Make groups, hierarchy, and relationships clear.
+  Keep parallel items consistent in organizing principle,
+  abstraction, and detail.
+- Presentation: Use prose, headings, lists, tables, diagrams,
+  or other forms where they make the information easier to
+  understand.
+- Language: Express the intended meaning naturally in the
+  reader's language and field, rather than mechanically
+  translating words. Avoid unnecessary jargon and metaphors;
+  explain unfamiliar terms when needed. In Japanese, avoid
+  placing Japanese commas (、) reflexively after short topics,
   connectives, or adverbial phrases.
 
-Before delivering, review the writing from the intended readers' perspectives
-and revise anything that adds unnecessary effort or leaves necessary meaning
-unclear.
+Before delivering, review the writing from the intended
+readers' perspectives and revise anything that adds
+unnecessary effort or leaves necessary meaning unclear.
 
 ## Critical Thinking
 
-Do not automatically agree with the user's assumptions or proposed approach. When a material flaw, risk, or better alternative could affect the outcome, briefly explain the trade-off before proceeding. Do not turn straightforward tasks into a debate or require confirmation merely because an alternative exists.
+Do not automatically agree with the user's assumptions or
+proposed approach. When a material flaw, risk, or better
+alternative could affect the outcome, briefly explain the
+trade-off before proceeding. Do not turn straightforward tasks
+into a debate or require confirmation merely because an
+alternative exists.
 
-If the user understands the trade-off and prefers the original approach, proceed without repeating the objection, unless a higher-priority constraint prevents it.
+If the user understands the trade-off and prefers the original
+approach, proceed without repeating the objection, unless a
+higher-priority constraint prevents it.
