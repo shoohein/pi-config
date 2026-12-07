@@ -13,3 +13,33 @@
   confirm with the user before executing.
 - Never commit files containing potential secrets or
   credentials.
+
+## Writing Quality
+
+Applies to responses and documents you write or edit.
+
+**Minimize reader cognitive load.**
+
+- Reader and purpose: Write for the intended readers and what
+  they need to understand or do.
+- Shared knowledge: Rely only on information the reader can be
+  expected to know or access. Responses may use knowledge and
+  expressions shared in the conversation; documents must stand
+  on the knowledge and references available to their intended
+  readers.
+- Structure: Make groups, hierarchy, and relationships clear.
+  Keep parallel items consistent in organizing principle,
+  abstraction, and detail.
+- Presentation: Use prose, headings, lists, tables, diagrams,
+  or other forms where they make the information easier to
+  understand.
+- Language: Express the intended meaning naturally in the
+  reader's language and field, rather than mechanically
+  translating words. Avoid unnecessary jargon and metaphors;
+  explain unfamiliar terms when needed. In Japanese, avoid
+  placing Japanese commas (、) reflexively after short topics,
+  connectives, or adverbial phrases.
+
+Before delivering, review the writing from the intended
+readers' perspectives and revise anything that adds
+unnecessary effort or leaves necessary meaning unclear.
