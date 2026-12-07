@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "linear": {
+      "url": "https://mcp.linear.app/mcp",
+      "exposure": "deferred",
+      "description": "Read and manage work in the authorized Linear workspace"
+    }
+  }
+}
