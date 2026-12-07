@@ -2,10 +2,13 @@
 /auth.json
 /models-store.json
 /sessions/
+/pi-subagents/
+/missions/
 
-# Pi installation and helper binaries
+# Pi installation, managed packages, and helper binaries
 /bin/
 /install/
+/npm/
 
 # Local development dependencies
 /node_modules/
