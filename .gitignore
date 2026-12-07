@@ -1,11 +1,19 @@
-# Pi runtime and sensitive files
+# Credentials
 /auth.json
+/mcp-auth.json
+
+# Local runtime state
 /models-store.json
 /sessions/
-/pi-subagents/
 /missions/
+/pi-subagents/
+/intercom/
 
-# Pi installation, managed packages, and helper binaries
+# MCP logs
+/mcp.log
+/mcp.log.1
+
+# Pi-managed installation and packages
 /bin/
 /install/
 /npm/
