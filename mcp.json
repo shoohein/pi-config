@@ -4,6 +4,11 @@
       "url": "https://mcp.linear.app/mcp",
       "exposure": "deferred",
       "description": "Read and manage work in the authorized Linear workspace"
+    },
+    "netlify": {
+      "url": "https://mcp.netlify.com/mcp",
+      "exposure": "deferred",
+      "description": "Read and manage projects and deployments in the authorized Netlify account"
     }
   }
 }
