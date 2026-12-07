@@ -1,0 +1,11 @@
+# Pi runtime and sensitive files
+/auth.json
+/models-store.json
+/sessions/
+
+# Pi installation and helper binaries
+/bin/
+/install/
+
+# Local development dependencies
+/node_modules/
