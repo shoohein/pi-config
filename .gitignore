@@ -18,5 +18,8 @@
 /install/
 /npm/
 
+# Herdr-managed integration
+/extensions/herdr-agent-state.ts
+
 # Local development dependencies
 /node_modules/
