@@ -1,0 +1,23 @@
+{
+  "lines": [
+    [["cwd", "branch", "sessionName"], ["provider", "model", "thinking", "route"]],
+    [["input", "output", "cacheRead", "cacheWrite", "cacheHit"], ["cost", "subscription", "context"]],
+    [["status:*"]]
+  ],
+  "items": {
+    "cwd": { "style": "name", "color": "accent" },
+    "branch": { "format": " {value}", "color": "syntaxKeyword", "priority": 5 },
+    "sessionName": { "priority": 0 },
+    "provider": { "alwaysShow": true, "color": "muted", "priority": 9 },
+    "model": { "color": "syntaxKeyword" },
+    "thinking": { "priority": 2 },
+    "cacheWrite": { "priority": 0 },
+    "cacheRead": { "priority": 1 },
+    "input": { "priority": 2 },
+    "output": { "priority": 3 },
+    "cacheHit": { "priority": 4, "color": "muted" },
+    "cost": { "color": "text" },
+    "context": { "style": "percent", "decimals": 0, "color": "muted" },
+    "status:*": { "maxLines": 2 }
+  }
+}

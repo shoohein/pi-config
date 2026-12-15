@@ -3,7 +3,8 @@
     "npm:pi-subagents@0.83.1",
     "npm:pi-intercom@0.18.1",
     "npm:pi-web-search@1.7.0",
-    "npm:pi-tidy@0.14.0"
+    "npm:pi-tidy@0.14.0",
+    "npm:@patrick-lindemann/pi-footer@0.3.0"
   ],
   "theme": "quiet-ink"
 }
