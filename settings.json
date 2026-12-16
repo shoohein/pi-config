@@ -6,7 +6,8 @@
     "npm:pi-tidy@0.14.0",
     "npm:@patrick-lindemann/pi-footer@0.3.0",
     { "source": "npm:pi-btw@0.10.1", "skills": [] },
-    "npm:@mblarsen/pi-message-jump@0.1.0"
+    "npm:@mblarsen/pi-message-jump@0.1.0",
+    "npm:@aoshizuku/pi-editor@0.1.1"
   ],
   "theme": "quiet-ink"
 }
