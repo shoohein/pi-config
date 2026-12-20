@@ -10,5 +10,19 @@
     "npm:@mblarsen/pi-message-jump@0.1.0",
     "npm:@aoshizuku/pi-editor@0.1.1"
   ],
-  "theme": "quiet-ink"
+  "theme": "quiet-ink",
+  "tidy": {
+    "userMessageStyle": "rail",
+    "userMessageAlign": "left",
+    "userMessageMaxWidth": "auto",
+    "groupOpen": true,
+    "toolRowLines": 2,
+    "codeBlocks": false,
+    "collapseTurns": "afterRun",
+    "messageHeaderStyle": "split",
+    "messageBorderColors": {
+      "assistant": "syntaxKeyword",
+      "user": "accent"
+    }
+  }
 }
