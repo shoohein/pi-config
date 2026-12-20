@@ -1,5 +1,6 @@
 {
   "packages": [
+    "~/repos/gh/shoohein/pi-realm",
     "npm:pi-subagents@0.83.1",
     "npm:pi-intercom@0.18.1",
     "npm:pi-web-search@1.7.0",
